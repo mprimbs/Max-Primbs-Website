@@ -1,4 +1,5 @@
 ---
+draft: true  # Hidden from the website. Set to false to show this research line again.
 # Documentation: https://wowchemy.com/docs/managing-content/
 
 title: "Stereotypes & Face Perception"
